@@ -34,15 +34,7 @@ const Home = () => {
 
       </div>
 
-      <motion.div className='mt-15'>
-        <Image
-          src="/hero-image.png"
-          width={1200}
-          height={200} 
-          className='p-7'
-          alt='hero-img'
-        />
-      </motion.div>
+      
 
 
     </div>

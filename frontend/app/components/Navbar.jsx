@@ -23,7 +23,7 @@ const Navbar = () => {
 
   const scrolled = scroll ? 'bg-white/80 backdrop-blur-xs border-b-2 border-neutral-100' : 'bg-white  border-b-2 border-transparent'
   return (
-    <div className={`${jakarta.className} bg-white top-0 left-0 sticky z-50 hidden md:display py-3 font-semibold md:flex md:justify-between items-center px-20 ${scrolled}`}>
+    <div className={`${jakarta.className} relative z-50 hidden py-3 font-semibold md:flex md:justify-between items-center px-20 ${scrolled}`}>
       <Link href="/">
         <img src="./logo.png" alt="Logo" className='h-10 w-15 center mt-1'/>
       </Link>

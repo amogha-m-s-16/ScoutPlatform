@@ -13,21 +13,21 @@ const success = [
     {
         id: 1,
         tag: "Discovery",
-        image: "/signin.png",
+        image: "/success1.png",
         href: "/talents",
         title: "How Rural Scout helps talented athletes get noticed beyond their local communities"
     },
     {
         id: 2,
         tag: "Scouting",
-        image: null,
+        image: "/success2.png",
         href: "/talents",
         title: "How scouts discover promising players without geographical limitations"
     },
     {
         id: 3,
         tag: "Opportunity",
-        image: null,
+        image: "/success3.png",
         href: "/signin",
         title: "How Rural Scout is making sports opportunities accessible to every aspiring athlete"
     }

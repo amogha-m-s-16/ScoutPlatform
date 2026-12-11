@@ -20,12 +20,12 @@ const Contact = () => {
         </p>
 
         <div className='flex gap-3 pt-7 lg:gap-5 lg:pt-15'>
-            <Link href="" className='font-medium text-white text-[14px] md:text-[16px] bg-black rounded-full px-4 py-2 cursor-pointer hover:bg-black/85 duration-200'>
+            <Link href="/talents" className='font-medium text-white text-[14px] md:text-[16px] bg-black rounded-full px-4 py-2 cursor-pointer hover:bg-black/85 duration-200'>
                 Explore athletes
             </Link>
                        
-            <Link href="" className='flex items-center text-[14px] md:text-[16px] bg-neutral-200 font-medium px-4 py-2 hover:bg-neutral-300 rounded-full cursor-pointer duration-300'>
-                See more <IoMdArrowForward className='ml-1 mt-0.1'/> 
+            <Link href="/signin" className='flex items-center text-[14px] md:text-[16px] bg-neutral-200 font-medium px-4 py-2 hover:bg-neutral-300 rounded-full cursor-pointer duration-300'>
+                Get started <IoMdArrowForward className='ml-1 mt-0.1'/> 
             </Link>
 
         </div>

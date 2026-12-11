@@ -7,7 +7,7 @@ const jakarta = Plus_Jakarta_Sans({
 
 const Content = () => {
   return (
-    <div className={`${jakarta.className} flex flex-col justify-center overflow-x-hidden px-10 py-20 lg:px-50 lg:py-40 `}>
+    <div id="about" className={`${jakarta.className} flex flex-col justify-center overflow-x-hidden px-10 py-20 lg:px-50 lg:py-40 `}>
         <h1 className='text-3xl md:text-4xl lg:text-5xl font-bold'>
             Talent is everywhere. <br /> Discovery shouldn't be a barrier.
         </h1>

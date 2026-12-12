@@ -8,7 +8,7 @@ class Settings(BaseSettings):
     FRONTEND_URL: str = "http://localhost:3000"
     BACKEND_URL: str = "http://localhost:8000"
 
-    DATABASE_URL: str = "postgresql+psycopg://postgres:postgres@localhost:5432/rural_scout"
+    DATABASE_URL: str = "postgresql+pg8000://postgres:postgres@localhost:5432/rural_scout"
 
     SECRET_KEY: str = "dev-secret-change-in-production-min-32-bytes"
     JWT_ALGORITHM: str = "HS256"

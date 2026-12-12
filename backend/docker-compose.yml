@@ -1,0 +1,16 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: rural-scout-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: rural_scout
+    ports:
+      - "5432:5432"
+    volumes:
+      - rural_scout_pgdata:/var/lib/postgresql/data
+
+volumes:
+  rural_scout_pgdata:

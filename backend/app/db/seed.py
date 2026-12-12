@@ -23,7 +23,7 @@ SEED_ATHLETES = [
         "achievements": "Best Player — Mandya District U-19 Cup (2025)\nState Sub-Junior Semifinalist (2024)",
         "experience": "5 years district & state amateur leagues",
         "profile_photo": "/signin.png",
-        "additional_photos": [],
+        "additional_photos": ["/success1.png"],
     },
     {
         "full_name": "Kavya Gowda",
@@ -37,7 +37,7 @@ SEED_ATHLETES = [
         "biography": "Trains daily at 5:30 AM on a 200m clay oval before college. Consistently clocks sub-12.1s in 100m district meets.",
         "achievements": "Gold Medal — 100m & 200m Rural Inter-District Meet (2025)\nPersonal Best: 11.94s (100m)",
         "experience": "4 years state & university track circuit",
-        "profile_photo": None,
+        "profile_photo": "/success1.png",
         "additional_photos": [],
     },
     {
@@ -52,7 +52,7 @@ SEED_ATHLETES = [
         "biography": "Generates sharp seam movement off the pitch with consistent speeds above 132 km/h in local red-ball tournaments.",
         "achievements": "28 wickets in 9 matches — Coastal Zone U-19 League\nPlayer of the Series — Udupi Open Cup (2025)",
         "experience": "6 years club & zonal cricket",
-        "profile_photo": None,
+        "profile_photo": "/success2.png",
         "additional_photos": [],
     },
     {
@@ -67,7 +67,7 @@ SEED_ATHLETES = [
         "biography": "Agile raider raised in a traditional akhada with explosive toe-touch speed and strong defensive ankle holds.",
         "achievements": "Top Raider (112 raid points) — North Karnataka Rural Championship\nState Camp Shortlist (2025)",
         "experience": "5 years rural mat & mud kabaddi",
-        "profile_photo": None,
+        "profile_photo": "/success3.png",
         "additional_photos": [],
     },
     {
@@ -82,7 +82,7 @@ SEED_ATHLETES = [
         "biography": "Endurance runner building aerobic capacity on rural hill roads. Focused on breaking into national cross-country qualifiers.",
         "achievements": "1st Place — Kalaburagi 10K Open (30:48)\nTop 5 — State Cross Country Finals (2025)",
         "experience": "4 years road & track endurance",
-        "profile_photo": None,
+        "profile_photo": "/success1.png",
         "additional_photos": [],
     },
     {
@@ -97,7 +97,7 @@ SEED_ATHLETES = [
         "biography": "Clinical two-footed striker leading her district side with 19 goals across the last two regional seasons.",
         "achievements": "Golden Boot — Western Rural Women's Cup (2025)\n19 goals in 14 official district matches",
         "experience": "4 years district & state women's football",
-        "profile_photo": None,
+        "profile_photo": "/success2.png",
         "additional_photos": [],
     },
 ]
